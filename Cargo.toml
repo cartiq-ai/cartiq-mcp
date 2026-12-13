@@ -7,7 +7,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.95"
 license = "MIT"
-repository = "https://github.com/cartiq-ai/mcp"
+repository = "https://github.com/cartiq-ai/cartiq-mcp"
 homepage = "https://www.cartiq.net"
 
 [workspace.dependencies]

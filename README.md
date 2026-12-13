@@ -1,6 +1,6 @@
 # cartiq-mcp
 
-[![CI](https://github.com/cartiq-ai/mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/cartiq-ai/mcp/actions/workflows/ci.yml)
+[![CI](https://github.com/cartiq-ai/cartiq-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/cartiq-ai/cartiq-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 CartIQ's commerce tools for AI agents, over the [Model Context Protocol](https://modelcontextprotocol.io).
@@ -34,14 +34,14 @@ Sign up at **https://www.cartiq.net** and create an API key.
 ### Prebuilt binaries
 
 Download the archive for your platform from the
-[latest release](https://github.com/cartiq-ai/mcp/releases/latest) (Linux x86_64/aarch64,
+[latest release](https://github.com/cartiq-ai/cartiq-mcp/releases/latest) (Linux x86_64/aarch64,
 macOS Intel/Apple silicon, Windows x86_64), unpack it, and put `cartiq-mcp` somewhere on your
 `PATH`. Each archive has a `.sha256` checksum beside it.
 
 ```sh
 # example: Linux x86_64
 VERSION=v0.1.0
-curl -LO https://github.com/cartiq-ai/mcp/releases/download/$VERSION/cartiq-mcp-$VERSION-x86_64-unknown-linux-gnu.tar.gz
+curl -LO https://github.com/cartiq-ai/cartiq-mcp/releases/download/$VERSION/cartiq-mcp-$VERSION-x86_64-unknown-linux-gnu.tar.gz
 tar xzf cartiq-mcp-$VERSION-x86_64-unknown-linux-gnu.tar.gz
 install cartiq-mcp-$VERSION-x86_64-unknown-linux-gnu/cartiq-mcp ~/.local/bin/
 ```
@@ -51,7 +51,7 @@ install cartiq-mcp-$VERSION-x86_64-unknown-linux-gnu/cartiq-mcp ~/.local/bin/
 With a Rust toolchain ([rustup](https://rustup.rs)):
 
 ```sh
-cargo install --git https://github.com/cartiq-ai/mcp cartiq-mcp
+cargo install --git https://github.com/cartiq-ai/cartiq-mcp cartiq-mcp
 ```
 
 ## Configure
