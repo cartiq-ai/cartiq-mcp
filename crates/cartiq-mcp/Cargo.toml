@@ -1,0 +1,23 @@
+[package]
+name = "cartiq-mcp"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "CartIQ's commerce tools over MCP stdio: a thin proxy to the CartIQ HTTPS API using your own API key."
+keywords = ["mcp", "model-context-protocol", "commerce", "cartiq", "agents"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+anyhow = { workspace = true }
+serde_json = { workspace = true }
+cartiq-mcp-wire = { path = "../cartiq-mcp-wire", version = "0.1.0" }
+# Blocking, because the loop is: read one line from stdin, answer it, repeat. An async loop
+# would add a scheduler for no concurrency. TLS is rustls, so there is no OpenSSL to link.
+reqwest = { workspace = true }
+
+[[bin]]
+name = "cartiq-mcp"
+path = "src/main.rs"
