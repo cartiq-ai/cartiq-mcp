@@ -19,9 +19,10 @@ cargo build
 cargo fmt --all --check
 cargo clippy --all-targets -- -D warnings
 cargo test
+cargo deny check
 ```
 
-CI runs exactly these three checks, and a pull request must pass all of them.
+CI runs exactly these four checks, and a pull request must pass all of them.
 
 The tests never touch the network: protocol handling is tested against a fake upstream, and
 the end-to-end tests in `crates/cartiq-mcp/tests/` run the real binary against a mock HTTP
