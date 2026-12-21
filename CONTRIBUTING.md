@@ -46,3 +46,9 @@ server on a local socket. Please keep it that way, and add a test with each beha
 
 Keep commits focused and describe *why* a change is needed. By contributing you agree that
 your contributions are licensed under the MIT License in [LICENSE](LICENSE).
+
+## Releasing
+
+1. Move the `## [Unreleased]` entries in [CHANGELOG.md](CHANGELOG.md) into a new `## [X.Y.Z] - YYYY-MM-DD` section, bump `version` in the root `Cargo.toml`, and update the links at the bottom.
+2. Tag the release commit `vX.Y.Z` and push the tag (`git tag vX.Y.Z && git push origin vX.Y.Z`).
+3. The `Release` workflow builds the binaries and publishes the GitHub Release with that changelog section as its notes. If the section is missing, the release job fails and nothing is published.
